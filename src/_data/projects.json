@@ -95,6 +95,52 @@
     ]
   },
   {
+    "title": "Mini Nola Nights",
+    "slug": "mini-nola-nights",
+    "year": "2026",
+    "tags": [
+      "Cinema 4D",
+      "Octane",
+      "Nuke",
+      "Motion Design",
+      "3D Visualization",
+      "Cinematic"
+    ],
+    "thumb": "images/work/mini-nola-nights/mini-nola-nights-hero.jpg",
+    "video": {
+      "provider": "vimeo",
+      "id": "1250921452",
+      "aspectRatio": "16 / 9"
+    },
+    "summary": "A miniature night flight over New Orleans.",
+    "description": [
+      "The camera starts near Audubon Park, follows St. Charles Avenue, then pulls back into a wide aerial view of the city and the Mississippi River.",
+      "Every car and streetlight sits on the real street grid: traffic drives its proper lanes and directions at time-lapse speed. Sound modifiers pulse the suburban lights to Jon Batiste's rendition of Für Elise. Paired with wireframe passes of the same flight.",
+      "Created in Cinema 4D and Octane, composited in Nuke.",
+      "Map data © OpenStreetMap contributors."
+    ],
+    "processTags": [
+      "Cinema 4D",
+      "Octane",
+      "Nuke",
+      "OpenStreetMap",
+      "Audio-Reactive Lighting"
+    ],
+    "format": "Aerial city visualization",
+    "images": [
+      { "src": "images/work/mini-nola-nights/mini-nola-nights-f0000.jpg", "alt": "A lit riverboat on the dark Mississippi with the glowing New Orleans shoreline behind it" },
+      { "src": "images/work/mini-nola-nights/mini-nola-nights-f0100.jpg", "alt": "The riverboat trailing a V-shaped wake beneath rows of warm city lights" },
+      { "src": "images/work/mini-nola-nights/mini-nola-nights-f0200.jpg", "alt": "Low aerial view of New Orleans streets glowing at night in miniature" },
+      { "src": "images/work/mini-nola-nights/mini-nola-nights-f0300.jpg", "alt": "Wide night view of the New Orleans street grid lit by cars and streetlights" },
+      { "src": "images/work/mini-nola-nights/mini-nola-nights-f0400.jpg", "alt": "Aerial view of the city lights stretching toward the river bend" },
+      { "src": "images/work/mini-nola-nights/mini-nola-nights-wire-f0000.jpg", "alt": "White-on-black wireframe of the riverfront and city at the opening of the flight" },
+      { "src": "images/work/mini-nola-nights/mini-nola-nights-wire-f0100.jpg", "alt": "Wireframe pass of the riverbank and the city behind it" },
+      { "src": "images/work/mini-nola-nights/mini-nola-nights-wire-f0200.jpg", "alt": "Wireframe view of the dense downtown blocks" },
+      { "src": "images/work/mini-nola-nights/mini-nola-nights-wire-f0300.jpg", "alt": "Wireframe of the city grid as the camera moves closer" },
+      { "src": "images/work/mini-nola-nights/mini-nola-nights-wire-f0400.jpg", "alt": "Close wireframe view of the downtown streets and buildings" }
+    ]
+  },
+  {
     "title": "Contagion End Credits",
     "slug": "contagion-end-credits",
     "year": "2026",
