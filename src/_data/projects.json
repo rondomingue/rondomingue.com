@@ -95,6 +95,65 @@
     ]
   },
   {
+    "title": "Contagion End Credits",
+    "slug": "contagion-end-credits",
+    "year": "2026",
+    "tags": [
+      "Houdini",
+      "Karma",
+      "After Effects",
+      "Title Design",
+      "Motion Design",
+      "Cinematic"
+    ],
+    "thumb": "images/work/contagion-end-credits/contagion-end-credits-hero.png",
+    "video": {
+      "provider": "vimeo",
+      "id": "1251080263",
+      "aspectRatio": "16 / 9"
+    },
+    "summary": "A spec reimagining of the end credits for Steven Soderbergh's Contagion (2011).",
+    "description": [
+      "Microscopic organisms bloom, tangle and rot behind ribbed laboratory glass while the credits surface through the infection, ending on an organic title that grows, decays and fades to black.",
+      "Built in Houdini and rendered in Karma, composited in After Effects.",
+      "Music: “Bat Pig” by Cliff Martinez."
+    ],
+    "processTags": [
+      "Houdini",
+      "Vellum",
+      "Karma XPU",
+      "After Effects",
+      "Title Design"
+    ],
+    "format": "End title sequence",
+    "images": [
+      {
+        "src": "images/work/contagion-end-credits/contagion-end-credits-f0072.png",
+        "alt": "Ribbed microorganisms drifting on a pale screen behind fluted glass, with the director credit"
+      },
+      {
+        "src": "images/work/contagion-end-credits/contagion-end-credits-f1608.png",
+        "alt": "Dark cell-net organisms tangling with amber lab readouts on the screen"
+      },
+      {
+        "src": "images/work/contagion-end-credits/contagion-end-credits-f2304.png",
+        "alt": "Green mould spreading out of the organisms as the screen goes dark"
+      },
+      {
+        "src": "images/work/contagion-end-credits/contagion-end-credits-f2688.png",
+        "alt": "Furry green and orange mould at its peak behind ribbed glass"
+      },
+      {
+        "src": "images/work/contagion-end-credits/contagion-end-credits-f3312.png",
+        "alt": "The Contagion title forming over the rotting mould"
+      },
+      {
+        "src": "images/work/contagion-end-credits/contagion-end-credits-f3648.png",
+        "alt": "The Contagion title glowing on a near-black screen with colour fringing"
+      }
+    ]
+  },
+  {
     "title": "Resonance Field",
     "slug": "resonance-field",
     "year": "2026",
